@@ -1,0 +1,2 @@
+# pencegahanaki
+CEGAHAKI
